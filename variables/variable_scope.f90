@@ -1,17 +1,38 @@
 module my_module
-  implicit none
-  integer :: n = 5
+    implicit none
+    integer :: n = 2
 end module my_module
 
-program main 
+program main
+    
     implicit none
-    real :: x
+    real :: x = 1.0
 
-    block 
-        use my_module, only: n
-        real :: y
-        y = 2.0
-        x = y ** n
-        print *, "The value of x is: ", x
+    block
+        use my_module, only: n ! you can import modules within blocks
+        print *, "n in module: ", n
     end block
+
+    print *, "x in main: ", x    
+
 end program main
+
+! module your_module
+!     implicit none
+!     integer :: n = 2
+! end module
+
+! program main
+!     implicit none
+!     real :: x
+
+!     block
+!         use your_module, only: n ! you can import modules within blocks
+!         real :: y ! local scope variable
+!         y = 2.0
+!         x = y ** n
+!         print *, y
+!     end block
+!     ! print *, y ! this is not allowed as y only exists during the block's scope
+!     print *, x  ! prints 4.00000000
+! end program
