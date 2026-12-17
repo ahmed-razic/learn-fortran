@@ -1,3 +1,3 @@
 program hello
-print *, "Hello, Fortran!"
+    print *, "Hello, Fortran!"
 end program hello
