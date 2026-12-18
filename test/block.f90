@@ -17,10 +17,10 @@ program main
     end block
 
 
-    print *, "variable x in module: ", x    !x is not visible because module is used only in block
+    print *, "variable x in module: ", x !x is not visible because module is used only in block
     
     print *, "Variable y in main: ", y
     
-    !print *, "Variable z in block", z       !z not visible in main, only in block
+    !print *, "Variable z in block", z !z not visible in main, only in block
     
 end program main
