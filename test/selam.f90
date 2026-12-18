@@ -6,7 +6,7 @@ program selam
     character(len=20) :: name
     
     greeting = "Esselamu alejkum, Fortran!"
-    name = "John Doe"
+    name = "Ahmed Razic"
     
     print *, greeting
     print *, "My name is ", name
